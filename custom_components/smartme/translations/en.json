@@ -3,11 +3,25 @@
   "config": {
     "step": {
       "user": {
+        "description": "How do you want to add a device?",
+        "menu_options": {
+          "account_existing": "Use existing account (auto-syncs all new devices)",
+          "account_new": "New account"
+        }
+      },
+      "account_new": {
         "title": "Smart-me Setup",
         "description": "The credentials will be used to pull the data from the server.",
         "data": {
           "username": "Username",
           "password": "Password"
+        }
+      },
+      "account_existing": {
+        "title": "Select account",
+        "description": "Multiple accounts are configured. Choose the account whose new devices should be synced.",
+        "data": {
+          "username": "Account"
         }
       },
       "device": {
@@ -20,7 +34,9 @@
     "abort": {
       "connenction": "Error during connection.",
       "authentication": "Error during authentication.",
-      "unknown": "Unknown Error"
+      "unknown": "Unknown Error",
+      "no_devices_found": "No devices found in this account.",
+      "no_new_devices": "All devices of this account are already configured."
     }
   },
   "entity": {

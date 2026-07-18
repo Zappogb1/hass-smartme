@@ -52,6 +52,15 @@ rm smartme.zip
 From the Home Assistant front page go to `Configuration` and then select `Devices & Services` from the list.
 Use the `Add Integration` button in the bottom right to add a new integration called `Smart-me`.
 
+If you already have a smart-me account configured, you can choose "Use existing account" to
+automatically add every device of that account which isn't set up yet, instead of re-entering
+your credentials and picking devices one by one.
+
+## Switches
+
+Devices that expose a `SwitchOn` field (e.g. the smart-me connect plugin power meter) get a
+switch entity, so the outlet can be turned on/off from Home Assistant and used in automations.
+
 ## Help and Contribution
 
 If you find a problem, feel free to report it and I will do my best to help you.

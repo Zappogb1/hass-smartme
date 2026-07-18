@@ -3,11 +3,25 @@
   "config": {
     "step": {
       "user": {
+        "description": "Wie möchtest du ein Gerät hinzufügen?",
+        "menu_options": {
+          "account_existing": "Bestehendes Konto verwenden (synct automatisch alle neuen Geräte)",
+          "account_new": "Neues Konto"
+        }
+      },
+      "account_new": {
         "title": "Smart-me Setup",
         "description": "Trage deine smart-me.com Zugangsdaten ein.",
         "data": {
           "username": "Benutzername",
           "password": "Kennwort"
+        }
+      },
+      "account_existing": {
+        "title": "Konto auswählen",
+        "description": "Es sind mehrere Konten eingerichtet. Wähle das Konto, dessen neue Geräte synchronisiert werden sollen.",
+        "data": {
+          "username": "Konto"
         }
       },
       "device": {
@@ -20,7 +34,9 @@
     "abort": {
       "connenction": "Fehler bei dem Verbindungsaufbau.",
       "authentication": "Fehler bei der Authentifizierung.",
-      "unknown": "Unbekannter Fehler."
+      "unknown": "Unbekannter Fehler.",
+      "no_devices_found": "Keine Geräte in diesem Konto gefunden.",
+      "no_new_devices": "Alle Geräte dieses Kontos sind bereits eingerichtet."
     }
   },
   "entity": {
