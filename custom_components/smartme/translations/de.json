@@ -67,6 +67,11 @@
       "counter_reading_export": {
         "name": "Stromzähler (Export)"
       }
+    },
+    "switch": {
+      "switch": {
+        "name": "Schalter"
+      }
     }
   }
 }

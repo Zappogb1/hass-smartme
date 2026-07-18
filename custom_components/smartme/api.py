@@ -33,6 +33,24 @@ class API:
         except ClientError as exc:
             raise APIConnectionError("Error connecting to api.")
 
+    async def setSwitchState(self, on: bool) -> None:
+        """Turn the device's relay/switch on or off (Obis-Code 63000C0101FF)."""
+        body = {
+            "DeviceID": self.deviceid,
+            "Actions": [{"ObisCode": "63000C0101FF", "Value": 1 if on else 0}],
+        }
+        try:
+            async with self._session.post(
+                url="https://smart-me.com:443/api/Actions",
+                auth=BasicAuth(self.username, self.password),
+                json=body,
+            ) as response:
+                response.raise_for_status()
+        except ClientResponseError as exc:
+            raise APIAuthError("Error connecting to api. Invalid username or password.")
+        except ClientError as exc:
+            raise APIConnectionError("Error connecting to api.")
+
 
 class APIAuthError(Exception):
     """Exception class for auth error."""

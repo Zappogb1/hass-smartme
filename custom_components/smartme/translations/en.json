@@ -67,6 +67,11 @@
       "counter_reading_export": {
         "name": "Electricity meter (Export)"
       }
+    },
+    "switch": {
+      "switch": {
+        "name": "Switch"
+      }
     }
   }
 }
